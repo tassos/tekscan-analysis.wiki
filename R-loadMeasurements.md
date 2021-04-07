@@ -1,4 +1,4 @@
-The load measurements script is used to import the variables that were saved from the MATLAB functions into R, and reshape them in the long table format. To do that, the script asks the user for the directory to save the resulting tables and for the MATLAB files to be loaded into R. The structure of the MATLAB files should be as the one described in the [measurementComparison](https://gitlab.mech.kuleuven.be/foot-and-ankle/tekscan-analysis/wikis/measurementsComparison#saving) page.
+The load measurements script is used to import the variables that were saved from the MATLAB functions into R, and reshape them in the long table format. To do that, the script asks the user for the directory to save the resulting tables and for the MATLAB files to be loaded into R. The structure of the MATLAB files should be as the one described in the [measurementComparison](measurementsComparison#saving) page.
 
 The script goes through all the individual MATLAB files and extracts all the information. It then saves several .Rdata files with sub-sets of those measurements:
 
