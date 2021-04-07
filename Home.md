@@ -18,7 +18,7 @@ Each of these actions is achieved by three main programs that are described in t
 
 In order for the programs to work, a specific structure of the files is assumed. All the calibration and actual measurements must be located in one main folder. The calibration measurements must be in a subfolder called 'Calibration measurements' and inside a sub-subfolder for each specific sensor. The actual measurements must be in a subfolder of the root folder for each specific sensor.
 
-
+![Folder structure necessary for this to work](https://github.com/tassos/tekscan-analysis/raw/library/docs/FolderStructure.png)
 
 During the calibration process, a new folder is created called 'Calibration matrices' inside which all the calibration matrices for the calibrated sensors are stored.
 
