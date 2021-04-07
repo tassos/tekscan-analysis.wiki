@@ -1,0 +1,3 @@
+The readCalibrationFiles is a simple function, that uses the [readTekscan](readTekscan) function to read the contents of a Tekscan file (in this case, a calibration file) and to save the average response of the sensor over time and space for each specific load and sensitivity, extract the actual load that was applied and store an index indicating how many points were used for the calibration for each sensitivity.
+
+To extract the load that was applied, the function is using [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) to detect it from the file name of the calibration file. Therefore, the [file name conventions](filename-conventions) must be used when saving the calibration files.
