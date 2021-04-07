@@ -35,4 +35,4 @@ wp<-ddply(mmppArea,.(Rows,Cols,Phase), function(x) data.frame(estimated.differen
 
 Eventually the mean peak pressure for each stance phase interval, case and area is exported in a [LaTeX](http://www.latex-project.org/) table and in a figure using the [ggplot2](http://ggplot2.org/) library.
 
-![Area_Time](uploads/1d94a7fab05610a525840c38de1a2bc8/Area_Time.png)
+![Area_Time](https://github.com/tassos/tekscan-analysis/raw/library/docs/Area_Time.png)
